@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Finance Task Tracker - Yusuf Yunusa</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Finance Task Tracker</h1>
+      <p>Track money tasks - by Yusuf Yunusa</p>
+      <form id="task-form">
+        <input
+          id="task-title"
+          type="text"
+          placeholder="e.g. Pay BYU-Pathway tuition"
+          required
+        />
+        <input id="task-amount" type="number" placeholder="Amount ₦" required />
+        <select id="task-type">
+          <option value="Expense">Expense</option>
+          <option value="Income">Income</option>
+          <option value="Saving">Saving</option>
+        </select>
+        <button type="submit">Add Task</button>
+      </form>
+      <div class="summary">
+        <p>Total Pending: <span id="total-pending">₦0</span></p>
+        <p>Total Done: <span id="total-done">₦0</span></p>
+      </div>
+      <ul id="task-list"></ul>
+    </div>
+    <script src="dist/main.js"></script>
+  </body>
+</html>
